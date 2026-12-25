@@ -32,11 +32,13 @@ for (const file of scripts) {
   }
 }
 
-// 2. Ключи перевода: оба языка — одинаковый набор
+// 2. Ключи перевода: у всех языков из module.json — тот же набор, что в русском
 const flat = (obj, prefix = "") =>
   Object.entries(obj).flatMap(([k, v]) => (v && typeof v === "object" ? flat(v, `${prefix}${k}.`) : [`${prefix}${k}`]));
-const langs = Object.fromEntries(["ru", "en"].map((l) => [l, new Set(flat(JSON.parse(readFileSync(join(root, "lang", `${l}.json`), "utf8"))))]));
-for (const [a, b] of [["ru", "en"], ["en", "ru"]]) {
+const languages = JSON.parse(readFileSync(join(root, "module.json"), "utf8")).languages;
+const langs = Object.fromEntries(languages.map((l) => [l.lang, new Set(flat(JSON.parse(readFileSync(join(root, l.path), "utf8"))))]));
+for (const file of walk("lang", [".json"])) if (!languages.some((l) => l.path === file)) fail(`перевод не указан в module.json: ${file}`);
+for (const [a, b] of Object.keys(langs).filter((l) => l !== "ru").flatMap((l) => [["ru", l], [l, "ru"]])) {
   for (const key of langs[a]) if (!langs[b].has(key)) fail(`ключ есть в ${a}, нет в ${b}: ${key}`);
 }
 

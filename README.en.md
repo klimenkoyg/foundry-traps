@@ -24,7 +24,8 @@ https://github.com/klimenkoyg/foundry-traps/releases/latest/download/module.json
   [Sequencer](https://foundryvtt.com/packages/sequencer) with the free [JB2A](https://foundryvtt.com/packages/JB2A_DnD5e):
   gases, runes, the sigil, acid and the collapsing roof then play JB2A effects, while mechanical
   traps keep their own, which show the device itself (you can turn this off in the settings).
-  In a trap's settings you can pick any installed JB2A animation — JB2A Patreon gives more choice.
+  In a trap's settings you can pick any installed JB2A animation — JB2A Patreon gives more choice,
+  and then you don’t need the free one.
 
 ## How to use
 
