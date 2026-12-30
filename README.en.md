@@ -145,20 +145,21 @@ party level is picked in the library. DCs stay as written.
 
 ## What sets a trap off
 
-Each trap uses one of three options — in the settings window, under Area and triggering:
+Right under the name in the settings window is **How it fires**: Automatic or Manual. For a trap on
+the map, the badge in its row on the On this scene tab switches the same thing with one click.
 
-1. **The area itself.** The trap fires when a character walks into its area. Pits, the bear trap,
+1. **Automatic, the trap itself.** It fires when a character walks into its area. Pits, the bear trap,
    darts, the blade, runes and plates work this way.
-2. **Triggers** — separate areas someone has to step on; the settings pick how many: one, two or
-   three. They appear in the trap's area, and the GM drags each one where it belongs with its teal
+2. **Automatic, triggers** — separate areas someone has to step on; “Stepping on” picks how many:
+   one, two or three. They appear in the trap's area, and the GM drags each one where it belongs with its teal
    ✥ handle on the map (× next to it removes it). Step on a trigger and the trap fires, hitting
    everyone in its own area (the one who stepped too, if they're in it). + next to the trap on the
    map, or the footprints button on the On this scene tab, adds another. The arrow volley, net,
    collapsing roof, boulder and gases come with one trigger.
-3. **Manual only.** The trap doesn't fire from footsteps — only from the ▶ button next to it on the
+3. **Manual.** The trap doesn't fire from footsteps — only from the ▶ button next to it on the
    map (everyone in its area) or Set off on the scene tab.
 
-**Every turn.** The same section has “Fires: When entered / When entered and every turn inside”.
+**Every turn.** The same section has “Hits: When entered / When entered and every turn inside”.
 With the second, in combat the trap also strikes at the start of the turn of everyone standing in
 its area — one card per turn (“starts its turn in the area”). Outside combat it fires only when
 entered. Molds, slime, razorvine and fumes work this way; such a trap has an Every turn badge on

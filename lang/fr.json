@@ -49,10 +49,10 @@
       "once": "Usage unique"
     },
     "Activators": {
-      "none": "Aucun — la zone elle-même déclenche le piège",
-      "1": "Un",
-      "2": "Deux",
-      "3": "Trois"
+      "none": "Le piège lui-même",
+      "1": "1 déclencheur",
+      "2": "2",
+      "3": "3"
     },
     "ActivatorName": "déclencheur",
     "ActivatorBehavior": {
@@ -65,8 +65,19 @@
       }
     },
     "Activation": {
+      "auto": "Automatique",
       "manual": "Manuel",
       "count": "Déclencheurs : {n}"
+    },
+    "Fire": {
+      "title": "Déclenchement",
+      "autoHint": "Quand quelqu’un marche dessus",
+      "manualHint": "Uniquement avec votre bouton ▶ sur la carte",
+      "step": "Marcher sur",
+      "when": "Frappe",
+      "idleTriggers": "Les déclencheurs de ce piège restent inactifs tant qu’il est en mode « Manuel ».",
+      "toManual": "Se déclenche tout seul quand quelqu’un marche dessus. Cliquez pour qu’il ne s’active qu’avec le bouton ▶.",
+      "toAuto": "Ne s’active qu’avec le bouton ▶. Cliquez pour qu’il se déclenche tout seul quand quelqu’un marche dessus."
     },
     "OnSave": {
       "half": "Moitié des dégâts",
@@ -431,7 +442,7 @@
       "otherScene": "Ce piège se trouve sur une autre scène.",
       "renamed": "Renommé : « {name} ».",
       "activatorAdded": "« {name} » : déclencheur ajouté. Déplacez-le sur la carte avec la poignée turquoise ✥.",
-      "activatorAddedManual": "« {name} » : déclencheur ajouté, mais le piège ne s’active que manuellement. Décochez cette option dans ses paramètres.",
+      "activatorAddedManual": "« {name} » : déclencheur ajouté, mais le piège ne s’active que manuellement. Passez-le en mode « Automatique ».",
       "activatorFailed": "« {name} » : impossible de placer le déclencheur ; le piège s’active depuis sa propre zone. Si vous venez de mettre à jour le module, relancez le monde.",
       "activatorMax": "« {name} » possède déjà {n} déclencheurs : c’est la limite.",
       "noRotation": "« {name} » : les pièges ne peuvent pas pivoter librement ; le bouton ↻ sur la carte permet une rotation de 90°.",
@@ -831,7 +842,7 @@
       "name": "Nom",
       "checks": "Tests",
       "damage": "Dégâts et effets",
-      "area": "Zone et déclenchement",
+      "area": "Taille de la zone",
       "effects": "Animation et son",
       "texts": "Textes",
       "check": "Résolution par",
@@ -854,9 +865,7 @@
       "play": "Prévisualiser l’animation",
       "reset": "Réinitialiser",
       "activatorHint": "Les déclencheurs apparaissent dans la zone du piège et touchent toutes les créatures qui s’y trouvent. Déplacez-les sur la carte avec la poignée turquoise ✥.",
-      "manualHint": "Ne s’active pas au passage d’une créature ; uniquement avec le bouton ▶ sur la carte ou « Déclencher » dans l’onglet de la scène.",
       "kind": "Type",
-      "everyTurn": "Déclenchement",
       "look": "Image sur la carte",
       "jb2aHint": "Cette liste apparaît parce que Sequencer et JB2A sont installés. Sans eux, le piège utilise son animation intégrée."
     },
