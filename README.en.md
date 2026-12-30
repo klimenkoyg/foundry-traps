@@ -10,6 +10,8 @@ A trap library for D&D 5e in Foundry VTT, with animations and sounds. The GM dra
 the map — it becomes a hidden region that fires when a character steps in: an effect on the scene,
 a saving throw or an attack, damage with resistances, a condition and a chat card.
 
+**[All modules by the author: Toxic's modules](https://toxicmodules.com/en.html)**
+
 ## Installation
 
 In Foundry: **Add-on Modules → Install Module**, paste the manifest URL at the bottom:
